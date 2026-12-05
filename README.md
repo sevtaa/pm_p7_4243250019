@@ -108,4 +108,4 @@ Aplikasi Planner Tugas Kuliah menerapkan pengelolaan state menggunakan Provider 
 
 ## Pernyataan Penggunaan AI
 
-AI digunakan sebagai alat bantu dalam menyusun kerangka proyek, memahami konsep Provider, `ChangeNotifier`, lifecycle StatefulWidget, serta membantu menyiapkan dokumentasi. Kode dipelajari, disesuaikan, dan diuji kembali oleh mahasiswa.
+AI digunakan sebagai alat bantu dalam menyusun kerangka proyek, memahami konsep Provider, `ChangeNotifier`, lifecycle StatefulWidget, serta membantu menyiapkan dokumentasi. Kode dipelajari, disesuaikan, dan dibuatoleh mahasiswa.
